@@ -1,0 +1,14 @@
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\bin\Debug\net10.0\Ejercicio-01-luhn.exe
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\bin\Debug\net10.0\Ejercicio-01-luhn.deps.json
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\bin\Debug\net10.0\Ejercicio-01-luhn.runtimeconfig.json
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\bin\Debug\net10.0\Ejercicio-01-luhn.dll
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\bin\Debug\net10.0\Ejercicio-01-luhn.pdb
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\Ejercicio-01-luhn.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\Ejercicio-01-luhn.AssemblyInfoInputs.cache
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\Ejercicio-01-luhn.AssemblyInfo.cs
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\Ejercicio-01-luhn.csproj.CoreCompileInputs.cache
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\Ejercicio-01-luhn.dll
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\refint\Ejercicio-01-luhn.dll
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\Ejercicio-01-luhn.pdb
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\Ejercicio-01-luhn.genruntimeconfig.cache
+C:\Users\Ronnie\Documents\DeLaHoz-Ronnie\Ejercicio-01-luhn\obj\Debug\net10.0\ref\Ejercicio-01-luhn.dll
